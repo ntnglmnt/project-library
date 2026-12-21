@@ -1,14 +1,7 @@
-class Book {
+const Book = { title: 'Dune', author: 'Frank Herbert', pages: 240, read: false, id: crypto.randomUUID()
+}
 
-    constructor(title, author, pages, read, id) {
-        this.title = title;
-        this.author = ' by ' + author;
-        this.pages = ', ' + pages + ' pages ';
-        this.read = ', ' + read;
-        this.id = crypto.randomUUID();
-    }
 
-    showContent() {
-        return this.title + this.author + this.pages + this.read
-    }
-};
+function createBook(title, author, pages, read) {
+    return  {title: this.title, author: this.author, pages: this.pages, read:this.read, id: crypto.randomUUID()}
+}
