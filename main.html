@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <form action="">
+    <form id="book-form" novalidate action="">
         <label for="title">title</label>
         <input type="text" name="" id="titleInput">
 
@@ -18,9 +18,11 @@
         <input type="number" name="" id="pagesInput">
 
         <label for="read">read / not read</label>
-        <input type="text" name="" id="readInput">
+        <input type="checkbox" name="" id="readInput">
 
+        <button type="submit"></button>
     </form>
+    <div id="book-display" class="display"></div>
     <script src="book.js"></script>
     <script src="library.js"></script>
     <script src="ui.js"></script>

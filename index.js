@@ -2,10 +2,8 @@ ui.createLibraryParts()
 
 const newBook = createBook('Dune', 'Frank Herbert', 240, false)
 library.addBook(newBook)
-console.log(library.books)
 
+const testBook = createBook('bummer', 'Toot Lavie', 330, false)
+library.addBook(testBook)
 
-const bookToBeDisplayed = createBookCard(newBook)
-
-const display = document.getElementById('book-display')
-display.appendChild(bookToBeDisplayed)
+renderBooks(library.books)

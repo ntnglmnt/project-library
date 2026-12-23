@@ -24,3 +24,12 @@ function createBookCard(book) {
     bookCard.textContent = book.title
     return bookCard
 }
+
+function renderBooks(books) {
+    const display = document.getElementById('book-display')
+    display.textContent = ''
+    books.forEach(book => {
+        const toBeDisplayed = createBookCard(book)
+        display.appendChild(toBeDisplayed)
+    });
+}
