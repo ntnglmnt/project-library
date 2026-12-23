@@ -4,6 +4,7 @@ const ui = {
 
         const display = document.createElement('div')
         display.classList.add('display')
+        display.id = 'book-display'
         display.textContent = ''
         document.body.appendChild(display);
 
@@ -21,6 +22,5 @@ const ui = {
 function createBookCard(book) {
     const bookCard = document.createElement('div')
     bookCard.textContent = book.title
-
     return bookCard
 }
